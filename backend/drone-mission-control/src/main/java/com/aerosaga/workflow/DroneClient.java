@@ -19,7 +19,7 @@ public class DroneClient {
                 DroneWorkflow.class,
                 WorkflowOptions.newBuilder()
                         .setTaskQueue("DRONE_TASK_QUEUE")
-                        .setWorkflowId("drone-normal-mission-002")
+                        .setWorkflowId("drone-normal-mission-003")
                         .build()
         );
 
